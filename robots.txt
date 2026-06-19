@@ -1,0 +1,5 @@
+# 上线前请将 example.com 替换为正式域名
+User-agent: *
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml

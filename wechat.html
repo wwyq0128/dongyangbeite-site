@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>东阳贝特 | 微信客户速览</title>
+    <meta
+      name="description"
+      content="东阳贝特微信客户速览页，快速了解公司简介、核心产品、资质能力与联系方式。"
+    />
+    <meta name="robots" content="noindex,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="东阳贝特 | 输送设备与工业密封解决方案" />
+    <meta
+      property="og:description"
+      content="20余年制造经验，主营皮带输送机、螺旋输送机、输送备件、工业密封件与橡胶配件。"
+    />
+    <meta property="og:image" content="assets/logo.png" />
+    <meta name="theme-color" content="#102947" />
+    <style>
+      :root {
+        --bg: #f6f2ea;
+        --card: rgba(255, 255, 255, 0.92);
+        --line: rgba(16, 41, 71, 0.1);
+        --text: #13263d;
+        --muted: #5a6878;
+        --primary: #102947;
+        --accent: #d17a36;
+        --shadow: 0 14px 36px rgba(16, 41, 71, 0.1);
+        --radius: 22px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top left, rgba(209, 122, 54, 0.18), transparent 30%),
+          linear-gradient(180deg, #faf6ef 0%, #eef2f5 100%);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .page {
+        width: min(100%, 760px);
+        margin: 0 auto;
+        padding: 18px 16px 32px;
+      }
+
+      .hero,
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+      }
+
+      .hero {
+        padding: 22px 18px 20px;
+      }
+
+      .eyebrow {
+        margin: 0 0 10px;
+        font-size: 0.82rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+
+      h1,
+      h2 {
+        margin: 0;
+        font-family: "Songti SC", "STSong", "Noto Serif SC", serif;
+      }
+
+      h1 {
+        font-size: 2rem;
+        line-height: 1.12;
+      }
+
+      h2 {
+        font-size: 1.16rem;
+        line-height: 1.3;
+      }
+
+      .hero p:last-of-type,
+      .card p,
+      .tip,
+      .chip-list span,
+      .fact span,
+      .contact-line {
+        color: var(--muted);
+      }
+
+      .hero p:last-of-type {
+        margin: 14px 0 0;
+        line-height: 1.7;
+      }
+
+      .action-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 18px;
+      }
+
+      .button,
+      .copy-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0 16px;
+        border-radius: 999px;
+        font-size: 0.98rem;
+        font-weight: 700;
+      }
+
+      .button.primary {
+        background: linear-gradient(135deg, var(--accent), #e29153);
+        color: #fff;
+      }
+
+      .button.secondary,
+      .copy-button {
+        border: 1px solid rgba(16, 41, 71, 0.12);
+        background: rgba(255, 255, 255, 0.9);
+        color: var(--primary);
+      }
+
+      .facts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 18px;
+      }
+
+      .fact {
+        padding: 14px;
+        background: rgba(16, 41, 71, 0.04);
+        border-radius: 18px;
+      }
+
+      .fact strong {
+        display: block;
+        font-size: 1.28rem;
+        color: var(--primary);
+      }
+
+      .stack {
+        display: grid;
+        gap: 14px;
+        margin-top: 14px;
+      }
+
+      .card {
+        padding: 18px;
+      }
+
+      .card p {
+        margin: 10px 0 0;
+        line-height: 1.7;
+      }
+
+      .chip-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 12px;
+      }
+
+      .chip-list span {
+        padding: 10px 12px;
+        border-radius: 999px;
+        background: rgba(16, 41, 71, 0.07);
+        font-size: 0.92rem;
+      }
+
+      .contact-card {
+        background: linear-gradient(180deg, rgba(16, 41, 71, 0.98), rgba(24, 54, 88, 0.96));
+        color: #fff;
+      }
+
+      .contact-card p,
+      .contact-card .contact-line,
+      .contact-card .tip {
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      .contact-list {
+        display: grid;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .contact-line {
+        display: flex;
+        gap: 10px;
+        line-height: 1.7;
+      }
+
+      .contact-line strong {
+        width: 72px;
+        flex: 0 0 72px;
+        color: #fff;
+      }
+
+      .contact-actions {
+        display: grid;
+        gap: 10px;
+        margin-top: 16px;
+      }
+
+      .copy-button {
+        width: 100%;
+        cursor: pointer;
+      }
+
+      .tip {
+        margin: 12px 0 0;
+        font-size: 0.88rem;
+      }
+
+      .footer-note {
+        margin-top: 14px;
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      @media (min-width: 681px) {
+        .action-grid,
+        .contact-actions {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .stack {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .contact-card {
+          grid-column: 1 / -1;
+        }
+      }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "日照东阳贝特机械技术有限公司",
+        "alternateName": "东阳贝特",
+        "email": "dybtrz@126.com",
+        "telephone": "+86-187-6330-3191",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "CN",
+          "addressRegion": "山东省",
+          "addressLocality": "日照市",
+          "streetAddress": "岚山区中楼橡塑产业集聚区（北区）"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Wechat Quick View</p>
+        <h1>东阳贝特<br />输送设备与工业密封制造</h1>
+        <p>
+          日照东阳贝特机械技术有限公司成立于2004年，集研发、生产、销售于一体，
+          主要提供皮带输送机、螺旋输送机、输送备件、工业密封件、液压胶管与机加工配套服务。
+        </p>
+
+        <div class="action-grid">
+          <a class="button primary" href="tel:18763303191">立即拨打电话</a>
+          <a class="button secondary" href="mailto:dybtrz@126.com">发送合作邮件</a>
+        </div>
+
+        <div class="facts">
+          <div class="fact">
+            <strong>2004</strong>
+            <span>公司成立</span>
+          </div>
+          <div class="fact">
+            <strong>22项</strong>
+            <span>截至2025年底发明与专利</span>
+          </div>
+          <div class="fact">
+            <strong>70+台套</strong>
+            <span>生产与检测设备</span>
+          </div>
+          <div class="fact">
+            <strong>20+家</strong>
+            <span>大型企业服务经验</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stack">
+        <article class="card">
+          <p class="eyebrow">Core Products</p>
+          <h2>核心产品</h2>
+          <div class="chip-list">
+            <span>皮带输送机</span>
+            <span>螺旋输送机</span>
+            <span>滚筒与托辊</span>
+            <span>清扫器与缓冲床</span>
+            <span>工业密封件</span>
+            <span>液压胶管</span>
+            <span>橡胶配件</span>
+            <span>机加工件</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Industry Service</p>
+          <h2>服务行业</h2>
+          <p>
+            面向钢铁、港口、造纸、石油设备、汽车、电子等行业客户，
+            支持新建项目配套、产线升级、备件替换、按工况定制加工与批量供货。
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Qualification</p>
+          <h2>资质能力</h2>
+          <div class="chip-list">
+            <span>ISO9001</span>
+            <span>ISO14001</span>
+            <span>ISO45001</span>
+            <span>高新技术企业</span>
+            <span>山东省“专精特新”企业</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="eyebrow">Factory</p>
+          <h2>工厂地址</h2>
+          <p>山东省日照市岚山区中楼橡塑产业集聚区（北区）</p>
+          <p>支持电话沟通、微信对接、邮件发送图纸和参数资料。</p>
+        </article>
+
+        <article class="card contact-card">
+          <p class="eyebrow">Contact</p>
+          <h2>快速联系东阳贝特</h2>
+
+          <div class="contact-list">
+            <div class="contact-line">
+              <strong>电话</strong>
+              <span><a href="tel:18763303191">187 6330 3191</a></span>
+            </div>
+            <div class="contact-line">
+              <strong>微信</strong>
+              <span>18763303191</span>
+            </div>
+            <div class="contact-line">
+              <strong>邮箱</strong>
+              <span><a href="mailto:dybtrz@126.com">dybtrz@126.com</a></span>
+            </div>
+            <div class="contact-line">
+              <strong>官网</strong>
+              <span><a href="index.html">查看完整企业官网</a></span>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <button class="copy-button" type="button" data-copy="18763303191">
+              复制微信 / 电话号
+            </button>
+            <button class="copy-button" type="button" data-copy="dybtrz@126.com">
+              复制邮箱
+            </button>
+          </div>
+
+          <p class="tip">如在微信中打开，若复制按钮不可用，也可以长按号码或邮箱手动复制。</p>
+        </article>
+      </section>
+
+      <p class="footer-note">
+        本页为微信转发轻量版，适合手机快速浏览；完整内容可进入企业官网查看。
+      </p>
+    </main>
+
+    <script>
+      document.querySelectorAll("[data-copy]").forEach((button) => {
+        button.addEventListener("click", async () => {
+          const value = button.getAttribute("data-copy");
+          if (!value) return;
+
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(value);
+              button.textContent = "已复制：" + value;
+            } else {
+              throw new Error("clipboard unavailable");
+            }
+          } catch (error) {
+            button.textContent = "请手动复制：" + value;
+          }
+
+          window.setTimeout(() => {
+            button.textContent = value === "18763303191" ? "复制微信 / 电话号" : "复制邮箱";
+          }, 2400);
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "日照东阳贝特机械技术有限公司",
+  "short_name": "东阳贝特",
+  "description": "输送设备与工业密封解决方案",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe7",
+  "theme_color": "#0f2742",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
